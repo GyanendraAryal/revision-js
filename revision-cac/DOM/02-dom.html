@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM | Add Element</title>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="day">Monday</div>
+      <div class="day">Tuesday</div>
+      //there is always a text node after a nodes ends
+      <!--  -->
+      <!--  -->
+      <div class="day">Wednesday</div>
+      <div class="day">Thursday</div>
+      <div class="day">Friday</div>
+    </div>
+    <div class="box">
+      <button onclick="addElement()">Click to add element</button>
+      <h3>Append Child</h3>
+    </div>
+  </body>
+  <script>
+    const parent = document.querySelector(".parent");
+    // console.log(parent.childNodes);
+
+    // console.log(parent);
+    // console.log(parent.children);
+    const childrens = parent.children;
+    // console.log("Childrens: ", childrens);
+    //Remember for in returns index
+    // for (let element in childrens) {
+    //   console.log(childrens[element]);
+    // }
+
+    // for (let element of childrens) {
+    //   element.style.backgroundColor = "green";
+    //   element.style.color = "white";
+    //   element.style.padding = "10px";
+    //   element.style.margin = "auto";
+    // }
+
+    // const element = document.querySelector(".day")
+    // console.log(element);
+    // console.log(element.parentElement);
+
+    let addElement = () => {
+      const element = document.createElement("p");
+      element.innerText = "Hello I'm from addElement";
+      let parent = document.querySelector(".box");
+      parent.appendChild(element);
+    };
+  </script>
+</html>
